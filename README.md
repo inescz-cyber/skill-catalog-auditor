@@ -44,7 +44,8 @@ python3 auditor.py sample
 python3 auditor.py path/to/your/skills --out audit-output
 
 # One long-context Savant request over the whole catalog
-SUBQ_API_KEY=... python3 auditor.py path/to/your/skills --call-savant
+export SUBQ_API_KEY  # set from your SubQ account first
+python3 auditor.py path/to/your/skills --call-savant
 ```
 
 Output: `stats.json`, `prompt.txt` (the exact single request), and with
