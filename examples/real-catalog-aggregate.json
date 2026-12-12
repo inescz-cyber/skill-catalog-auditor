@@ -1,0 +1,16 @@
+{
+  "skill_count": 311,
+  "total_bytes": 3857571,
+  "approx_tokens": 964392,
+  "missing_name": 11,
+  "missing_description": 12,
+  "duplicate_names": {},
+  "red_flag_counts": {
+    "ignore_instructions": 6,
+    "exfiltrate": 3,
+    "credential_path": 37,
+    "curl_pipe_shell": 2,
+    "destructive": 1
+  },
+  "skills_with_any_flag": 45
+}
